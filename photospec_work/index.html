@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free online photo and signature tools. Compress images to a target KB, resize pixels, crop passport-style photos, prepare signatures and convert JPG, PNG and WebP files. Private browser-based processing.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="keywords" content="photo size compressor, image compressor to 20KB, image resizer, passport photo maker, visa photo maker, signature resizer, JPG converter, PNG converter, photo cropper">
+<meta property="og:site_name" content="PhotoSpec"><meta property="og:locale" content="en_US"><meta property="og:image" content="hero-visual.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="PhotoSpec — Free Photo & Signature Tools"><meta name="twitter:description" content="Resize, compress, crop and prepare application photos in your browser.">
+<meta name="theme-color" content="#087b4d"><meta name="application-name" content="PhotoSpec"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="PhotoSpec"><meta name="mobile-web-app-capable" content="yes"><meta property="og:title" content="PhotoSpec — Free Online Photo & Signature Tools"><meta property="og:description" content="Resize, compress, crop and prepare application photos and signatures in your browser."><meta property="og:type" content="website"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png" type="image/png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Free Online Photo & Signature Tools | PhotoSpec</title>
+<style>
+:root{--ink:#101827;--muted:#596579;--green:#087b4d;--green2:#00834f;--paper:#fff;--line:#e7edf0;--shadow:0 5px 20px #17382b12}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:15px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1480px;margin:auto;padding:0 30px}
+header{background:linear-gradient(110deg,#fff 0%,#f8fcfa 60%,#effaf4 100%);color:var(--ink);position:relative;overflow:hidden}nav{height:74px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1;background:#ffffffeb;border-bottom:1px solid #e9efed}.brand{display:flex;align-items:center;gap:12px;font-weight:850;font-size:31px;letter-spacing:-1.2px}.brandmark{width:58px;height:48px;border-radius:12px;background:#159b70;display:grid;place-items:center;color:white;font-size:30px}.brand small{display:block;font-size:13px;letter-spacing:0;font-weight:600;margin-top:-5px}.navright{display:flex;align-items:center;gap:27px;color:#101827;font-size:15px}.navright span{white-space:nowrap}.pill{background:#07834e;color:#fff;border-radius:30px;padding:10px 19px;font-weight:750;box-shadow:0 4px 12px #087b4d22}
+.hero{padding:18px 0 0;position:relative;display:grid;grid-template-columns:.88fr 1.12fr;gap:18px;align-items:center;min-height:410px}.hero>div:first-child{padding:14px 0 20px}.eyebrow{display:none}.hero h1{font-size:clamp(46px,5vw,70px);line-height:.99;letter-spacing:-3px;margin:0 0 14px;max-width:660px;font-weight:850}.hero h1 span{color:#087b4d}.hero p{color:#172033;font-size:21px;line-height:1.35;max-width:590px;margin:0 0 22px}.checks{display:none}.hero-art{height:410px;background:url('hero-visual.png') center center/cover no-repeat;min-width:0}.uploadbox{background:transparent;color:var(--ink);padding:0;border-radius:0;box-shadow:none;position:relative;max-width:590px}.uploadinner{border:1.5px dashed #6ab99a;border-radius:18px;padding:15px 18px;text-align:center;min-height:128px;display:grid;grid-template-columns:90px 1fr;grid-template-rows:auto auto auto;align-items:center;justify-items:center;column-gap:10px}.uploadicon{grid-row:1/4;width:76px;height:70px;border-radius:20px;background:#e6f7ef;display:grid;place-items:center;color:#07834e;font-size:45px;margin:0}.uploadinner h3{margin:0;font-size:17px;align-self:end}.uploadinner p{font-size:12px;color:var(--muted);margin:0;align-self:center}.primary{border:0;background:linear-gradient(100deg,#07834e,#006b42);color:#fff;padding:11px 23px;border-radius:30px;font-weight:750;font-size:14px;box-shadow:0 4px 10px #087b4d20}.primary:hover{background:#075f3e}.filehint{font-size:11px!important;margin:6px 0 0!important;grid-column:1/3;align-self:start}
+.trust{max-width:1480px;margin:0 auto 0;padding:15px 30px;background:#f6f9fa;border:1px solid #e8eef0;border-radius:28px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 4px 18px #172b3610}.trustitem{display:flex;align-items:center;justify-content:center;gap:15px;padding:0 12px;border-right:1px solid #c9d2d8}.trustitem:last-child{border:0}.trustico{font-size:31px;color:#07834e}.trustitem b{display:block;font-size:15px}.trustitem small{font-size:12px;color:#465366}
+main{padding:16px 0 45px}.sectionhead{display:block;text-align:center;margin:0 auto 17px}.sectionhead h2{font-size:30px;letter-spacing:-1px;margin:0 0 1px}.sectionhead p{margin:0;color:#172033;font-size:15px}.tag{display:none}.tools{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.tool{background:#fff;border:1px solid #e8edf0;border-radius:22px;padding:12px;text-align:left;min-height:94px;transition:.18s;box-shadow:0 3px 10px #12291c0c;display:grid;grid-template-columns:70px 1fr 24px;grid-template-rows:1fr;align-items:center;gap:10px}.tool:hover,.tool.active{border-color:#8dcab0;transform:translateY(-2px);box-shadow:var(--shadow)}.tool.active{background:#f4fbf7}.toolico{width:68px;height:68px;border-radius:22px;background:#e7f8ef;display:grid;place-items:center;font-size:30px;margin:0;color:#07834e}.tool strong{display:block;font-size:15px;margin-bottom:2px;line-height:1.2}.tool small{color:var(--muted);font-size:12px}.tool:after{content:'➜';width:23px;height:23px;border:2px solid #dcebe4;border-radius:50%;display:grid;place-items:center;color:#075d3e;font-size:13px}
+.workspace{margin-top:25px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}.workhead{padding:20px 23px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.workhead h3{margin:0;font-size:17px}.workhead p{margin:3px 0 0;color:var(--muted);font-size:12px}.workbody{display:grid;grid-template-columns:1fr 280px;min-height:350px}.preview{padding:24px;display:flex;align-items:center;justify-content:center;background:#f8faf7;min-height:350px}.empty{color:#8b9991;text-align:center;font-size:13px}.empty b{display:block;font-size:34px;margin-bottom:7px;color:#b5c4b9}.preview img{max-width:100%;max-height:420px;object-fit:contain;border-radius:6px;box-shadow:0 5px 25px #1d30221a}.controls{padding:22px;border-left:1px solid var(--line)}.controls label{display:block;font-size:11px;font-weight:800;color:#53645a;margin:0 0 6px}.controls input,.controls select{width:100%;padding:10px;border:1px solid #dce4dc;border-radius:9px;margin-bottom:14px;background:white;color:var(--ink);font-size:13px}.controlrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.action{width:100%;margin-top:4px}.secondary{border:1px solid #dce5dc;background:#fff;color:#314b3e;padding:10px 13px;border-radius:9px;font-size:12px;font-weight:700;width:100%;margin-top:8px}.status{font-size:11px;color:var(--muted);margin-top:12px;min-height:17px}.privacy{margin-top:20px;background:#eaf7ef;border-radius:14px;padding:16px 18px;display:flex;gap:12px;align-items:center;color:#3c5948;font-size:12px}.privacy b{display:block;font-size:13px;color:#1c3e2d}.cta{margin:22px 0 0;background:linear-gradient(100deg,#e4f8ee,#d9f5e7);border-radius:60px;padding:17px 30px;display:flex;align-items:center;justify-content:space-between;gap:18px}.cta b{font-size:19px}.cta p{margin:2px 0 0;font-size:13px}.cta .primary{padding:16px 32px;font-size:15px}.foot{background:#004c39;color:#fff;padding:24px 0;font-size:13px;text-align:center}.foot .shell{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+@media(max-width:1000px){.hero{grid-template-columns:1fr 1fr}.hero h1{font-size:48px}.hero p{font-size:17px}.tools{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr);gap:12px}.trustitem:nth-child(2){border:0}}
+@media(max-width:650px){.shell{padding:0 16px}.brand{font-size:23px}.brandmark{width:43px;height:40px}.brand small{font-size:10px}.navright{gap:8px;font-size:11px}.navright span:not(.pill){display:none}.pill{padding:8px 10px}.hero{grid-template-columns:1fr;padding:30px 0 0;gap:0}.hero h1{font-size:43px;letter-spacing:-2px}.hero p{font-size:16px}.hero-art{height:260px;grid-row:2;background-position:center}.uploadinner{min-height:125px;padding:12px}.trust{margin:0 10px;padding:12px 8px;border-radius:20px;gap:8px}.trustitem{justify-content:flex-start;padding:4px 5px;border:0!important;gap:7px}.trustico{font-size:22px}.trustitem b{font-size:11px}.trustitem small{font-size:9px}.sectionhead h2{font-size:24px}.sectionhead p{font-size:12px}.tools{grid-template-columns:1fr;gap:8px}.tool{min-height:78px;grid-template-columns:54px 1fr 22px;padding:9px 11px;border-radius:16px}.toolico{width:50px;height:50px;border-radius:16px;font-size:23px}.tool strong{font-size:14px}.tool small{font-size:11px}.workbody{grid-template-columns:1fr}.controls{border-left:0;border-top:1px solid var(--line)}.preview{min-height:230px}.cta{border-radius:22px;display:block;padding:20px}.cta .primary{margin-top:13px}.foot .shell{display:block}.foot span{display:block;margin-top:5px}}
+.navright a{color:inherit;text-decoration:none}.navright button{border:0}.privacy p{margin:8px 0;color:var(--muted)}
+@media(max-width:650px){.navright a:not(.pill){display:none}.navright{gap:6px}.navright .pill{font-size:10px}}
+
+.guidepanel{margin-top:18px;border:1px solid #e3ece6;border-radius:18px;padding:22px;background:#fbfefc}.guidepanel h2{font-size:23px;margin:0 0 8px}.guidepanel h3{font-size:16px;margin:18px 0 6px}.guidepanel p,.guidepanel li{color:#4d5d54;font-size:14px}.guidepanel ol,.guidepanel ul{padding-left:21px}.guidepanel .guidegrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.seo-content{padding:24px 0}.seo-content h2{font-size:25px;margin:20px 0 8px}.seo-content p,.seo-content li{color:#536157;line-height:1.7}.seo-links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.seo-links a{color:#087b4d;font-weight:700;text-decoration:none;padding:10px;border:1px solid #e3ece6;border-radius:10px}.legal-links a{color:inherit;margin:0 8px}
+@media(max-width:650px){.guidepanel{padding:16px}.guidepanel .guidegrid,.seo-links{grid-template-columns:1fr}.seo-content h2{font-size:21px}}
+
+.tool{grid-template-rows:auto auto;align-content:center;row-gap:0}.tool .toolico{grid-area:1/1/3/2}.tool strong{grid-area:1/2;align-self:end}.tool small{grid-area:2/2;align-self:start}.tool:after{grid-area:1/3/3/4}
+.navright a.pill{color:#fff}.uploadicon{white-space:nowrap;font-size:34px}
+.toolico{font-size:44px;line-height:1}
+@media(max-width:650px){.tool{grid-template-columns:62px 1fr 22px}.toolico{width:60px;height:60px;font-size:36px}}
+.preview{position:relative;flex-direction:column;gap:12px}
+.busy{position:absolute;inset:0;background:#ffffffd9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font-weight:750;color:#07834e;font-size:15px}
+.busy i{width:46px;height:46px;border:5px solid #d5eee2;border-top-color:#07834e;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.done{background:#07834e;color:#fff;border-radius:30px;padding:7px 16px;font-size:13px;font-weight:750}
+.more{width:100%;text-align:center;border-top:1px solid var(--line);padding-top:12px}.more b{display:block;font-size:13px;margin-bottom:9px}.more div{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}.more button{border:1px solid #cfe5d9;background:#f4fbf7;color:#075d3e;border-radius:30px;padding:7px 12px;font-size:12px;font-weight:700}
+
+/* Clear result-first workspace */
+.workspace{margin-top:18px;border:1px solid #dce9e1;box-shadow:0 12px 34px #123b2812}
+.workhead{background:linear-gradient(100deg,#f1fbf5,#fff);padding:18px 22px}
+.workhead h3{font-size:20px;letter-spacing:-.3px}
+.preview{align-items:stretch;justify-content:flex-start;padding:18px;gap:14px;min-width:0}
+.preview .empty{margin:auto}
+.compare-grid{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.compare-card{min-width:0;background:#fff;border:1px solid #e1e9e4;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.compare-card.result-card{border:2px solid #159b70;background:#fbfffc}
+.compare-label{font-size:12px;font-weight:800;color:#4c6255;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.compare-label em{font-style:normal;color:#087b4d;background:#e5f7ed;padding:4px 8px;border-radius:20px;font-size:10px}
+.compare-card img{width:100%;height:260px;object-fit:contain;background:#f6f8f6;border-radius:9px;box-shadow:none}
+.result-stats{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.result-stat{background:#f5faf7;border:1px solid #e2eee6;border-radius:11px;padding:10px;text-align:center;min-width:0}
+.result-stat b{display:block;font-size:15px;color:#075d3e;overflow-wrap:anywhere}
+.result-stat small{font-size:10px;color:#647469}
+.result-ready{width:100%;background:#eaf8f0;color:#075d3e;border:1px solid #ccebd8;border-radius:12px;padding:10px 12px;text-align:center;font-size:13px;font-weight:800}
+.tool-library-head{margin-top:34px;padding-top:24px;border-top:1px solid #edf1ee}
+@media(max-width:650px){.preview{padding:12px;min-height:0}.compare-grid{grid-template-columns:1fr}.compare-card img{height:220px}.result-stats{grid-template-columns:repeat(3,1fr)}.result-stat{padding:8px 4px}.result-stat b{font-size:12px}.result-stat small{font-size:9px}.workhead{padding:15px}.tool-library-head{margin-top:25px}}
+
+
+.ux-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 16px}.ux-steps>div{border:1px solid #e2ebe5;border-radius:14px;padding:13px;display:grid;grid-template-columns:32px 1fr;column-gap:9px;align-items:center;background:#fff}.ux-steps b{grid-row:1/3;background:#e8f7ef;color:#087b4d;border-radius:50%;width:30px;height:30px;display:grid;place-items:center}.ux-steps strong{font-size:13px}.ux-steps small{font-size:11px;color:#69776f}.tool-explainer{padding:15px 22px;background:#f0faf4;border-bottom:1px solid #dcece2}.tool-explainer b{font-size:14px;color:#087b4d}.tool-explainer p{margin:4px 0;font-size:14px;color:#172033}.tool-explainer small{color:#64736a;font-size:12px}.compare-label{font-weight:750}.preview .empty{max-width:320px;line-height:1.6}.controls .helper-note{background:#f3f7f4;border-radius:10px;padding:10px;font-size:12px;color:#53645a;line-height:1.5;margin:0 0 12px}.controls .section-label{font-size:12px;color:#087b4d;font-weight:800;margin:4px 0 8px}
+@media(max-width:650px){.ux-steps{grid-template-columns:repeat(2,1fr);gap:8px}.ux-steps>div{padding:10px}.hero{grid-template-columns:1fr}.hero-art{display:none}.hero h1{font-size:40px}.uploadinner{grid-template-columns:1fr}.uploadicon{grid-row:auto}}
+</style>
+</head>
+<body>
+<header><div class="shell">
+<nav><div class="brand"><div class="brandmark">◉</div><div>PhotoSpec<small>Prepare · Edit · Apply</small></div></div><div class="navright"><a class="pill" href="#home">⌂ Home</a><a href="#tools">Tools</a><a href="#how">How it works</a><a href="#faqs">FAQs</a><button class="pill" id="installApp" hidden>Install app</button><span class="pill">✓ Free tools</span></div></nav>
+<section class="hero" id="home"><div><h1>Know what to upload.<br><span>Get the right result.</span></h1><p>Choose a tool, see an example, upload your own image and preview the result before downloading. Free and private in your browser.</p><div class="uploadbox"><div class="uploadinner" id="dropzone"><div class="uploadicon">☁↑</div><h3>Start by choosing a tool below</h3><p>Then upload the photo or signature you want to edit.</p><button class="primary" id="heroUpload">▣ &nbsp;Choose Image</button><input type="file" id="fileInput" accept="image/*" hidden><p class="filehint">Supports: JPG, PNG, WebP &nbsp;·&nbsp; No Signup Required</p></div></div></div><div class="hero-art" role="img" aria-label="Example application portrait photos and printable photo sheet"></div></section></div></header>
+<div class="trust"><div class="trustitem"><span class="trustico">🛡</span><div><b>Private by design</b><small>Your photos stay on your device</small></div></div><div class="trustitem"><span class="trustico">ϟ</span><div><b>Lightning Fast</b><small>Get results in seconds</small></div></div><div class="trustitem"><span class="trustico">▣</span><div><b>Works Everywhere</b><small>Desktop, Tablet &amp; Mobile</small></div></div><div class="trustitem"><span class="trustico">☻</span><div><b>Easy to Use</b><small>No technical skills needed</small></div></div></div>
+<main class="shell">
+<div class="ux-steps" aria-label="How PhotoSpec works"><div><b>1</b><strong>Choose a tool</strong><small>Read what it does</small></div><div><b>2</b><strong>Upload your file</strong><small>Use your own photo</small></div><div><b>3</b><strong>Preview result</strong><small>Check before saving</small></div><div><b>4</b><strong>Download</strong><small>Save to your device</small></div></div>
+<section class="workspace" id="workspace">
+<div class="workhead"><div><h3 id="toolTitle">Exact KB Compressor</h3><p id="toolDesc">Compress an image to a target file size.</p></div><span class="tag" id="fileBadge">No image selected</span></div>
+<div class="tool-explainer" id="toolExplainer"><b>What this tool does</b><p id="toolPurpose">Reduce the file size of your image so it fits an upload limit.</p><small id="toolInputHint">Upload a JPG or PNG photo. The example is only a demonstration; it is not your photo.</small></div><div class="workbody"><div class="preview" id="preview"><div class="empty"><b>▧</b>Upload an image to see your preview</div></div><aside class="controls" id="controls"></aside></div>
+</section>
+<div class="sectionhead tool-library-head"><h2>Explore all 10 tools</h2><p>Choose another tool anytime — your workspace stays above.</p></div>
+<div class="tools" id="tools">
+<button class="tool active" data-tool="compress"><div class="toolico">⇩</div><strong>Exact KB Compressor</strong><small>Reduce file size</small></button>
+<button class="tool" data-tool="resize"><div class="toolico">↔</div><strong>Image Resizer</strong><small>Set exact dimensions</small></button>
+<button class="tool" data-tool="passport"><div class="toolico">▣</div><strong>Passport Photo</strong><small>Make a print-ready photo</small></button>
+<button class="tool" data-tool="visa"><div class="toolico">▤</div><strong>Visa Photo</strong><small>Custom visa dimensions</small></button>
+<button class="tool" data-tool="signature"><div class="toolico">✎</div><strong>Signature Resizer</strong><small>Resize signature image</small></button>
+<button class="tool" data-tool="white"><div class="toolico">◯</div><strong>White Background</strong><small>Lighten plain background</small></button>
+<button class="tool" data-tool="crop"><div class="toolico">⌗</div><strong>Photo Cropper</strong><small>Crop to a ratio</small></button>
+<button class="tool" data-tool="join"><div class="toolico">⊞</div><strong>Photo + Signature</strong><small>Combine two images</small></button>
+<button class="tool" data-tool="convert"><div class="toolico">⇄</div><strong>JPG / PNG Converter</strong><small>Change image format</small></button>
+<button class="tool" data-tool="sheet"><div class="toolico">▦</div><strong>Passport Photo Sheet</strong><small>Arrange for printing</small></button>
+</div>
+<section class="guidepanel" id="toolGuide" aria-live="polite">
+<h2 id="guideTitle">How to use the Exact KB Compressor</h2>
+<p id="guideIntro">Follow these steps to prepare your image.</p>
+<div class="guidegrid"><div><h3>How to use it</h3><ol id="guideSteps"></ol></div><div><h3>Tips and important notes</h3><ul id="guideTips"></ul></div></div>
+</section>
+<section id="how" class="privacy"><span style="font-size:23px">⌑</span><div><b>Your images stay on your device</b>PhotoSpec processes images locally in your browser. Your selected files are not uploaded to a server by this website.</div></section>
+<section class="privacy" style="background:#f6f8fa;margin-top:10px"><div><b>How it works</b>1. Choose a tool. 2. Select your image. 3. Adjust the settings. 4. Process and download your result. No account is needed.</div></section>
+<section class="seo-content" id="about-tools">
+<h2>Free online photo tools for applications</h2>
+<p>PhotoSpec brings common photo and signature preparation tasks into one simple browser-based workspace. Use the image compressor when a form sets a file-size limit, the image resizer when exact pixel dimensions are required, and the cropper when you need a particular aspect ratio. You can also prepare a signature image, combine a portrait with a signature, convert common image formats, or arrange repeated photos on a print sheet.</p>
+<h2>Choose the right tool for your requirement</h2>
+<div class="seo-links">
+<a href="tools/exact-kb-image-compressor/">Compress an image to a target KB</a><a href="tools/image-resizer/">Resize an image in pixels</a><a href="tools/passport-photo-maker/">Make a passport-style photo</a><a href="tools/visa-photo-maker/">Prepare a visa-style photo</a><a href="tools/signature-resizer/">Resize a signature image</a><a href="tools/white-background-maker/">Make a plain background white</a><a href="tools/photo-cropper/">Crop an image to a ratio</a><a href="tools/photo-signature-joiner/">Combine photo and signature</a><a href="tools/jpg-png-webp-converter/">Convert JPG, PNG and WebP</a><a href="tools/passport-photo-print-sheet/">Create a passport photo print sheet</a>
+</div>
+<h2>Check the application rules before submitting</h2>
+<p>Photo dimensions, file-size limits, background rules, head position and accepted formats differ between government departments, visa systems, employers, schools and online forms. PhotoSpec provides editing controls; it does not certify that an image meets a particular authority's rules. Always compare the final file with the current instructions published by the organization receiving your application.</p>
+<h2>Private image processing</h2><p>Image editing is performed in your browser using local browser capabilities. Your selected images are not sent to a PhotoSpec image-processing server by these tools. If you use a shared device, download your result only to a location you control and clear local downloads when appropriate.</p>
+</section>
+<section id="faqs" class="privacy" style="display:block;background:#fff;border:1px solid var(--line)"><b>Frequently asked questions</b><p><b>Are the tools free?</b> Yes. The tools on this page are free to use.</p><p><b>Are my photos uploaded?</b> Image processing happens locally in your browser; this page does not send selected images to a PhotoSpec processing server.</p><p><b>Will my photo meet passport or visa rules?</b> Not automatically. Requirements vary by country and application. Check the official authority's current instructions before submitting.</p><p><b>Can I use PhotoSpec on my phone?</b> Yes. The website is responsive and can be installed as an app on supported browsers.</p></section>
+<div class="cta"><div><b>PhotoSpec — Prepare your application photos in minutes</b><p>Free, simple tools for jobs, visas and more. Always verify official application requirements.</p></div><button class="primary" onclick="document.getElementById('fileInput').click()">Start Using Free Tools &nbsp; →</button></div>
+</main>
+<footer class="foot"><div class="shell"><b>PhotoSpec — Simple Tools. Big Difference.</b><span>Free online image tools · <a href="#faqs" style="color:white">Help & FAQs</a> · Always check official application requirements.</span><span class="legal-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="sitemap.xml">Sitemap</a></span><span>© <span id="year"></span> PhotoSpec</span></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+let source=null, sourceName="image", second=null, active="compress", lastBlob=null, job=0, resultUrl=null, lastDimensions=null;
+const specs={
+compress:["Exact KB Compressor","Compress an image to a target file size."],
+resize:["Image Resizer","Set the exact pixel dimensions you need."],
+passport:["Passport Photo Maker","Create a cropped passport-style image. Confirm official size requirements first."],
+visa:["Visa Photo Maker","Set custom dimensions for your visa application."],
+signature:["Signature Resizer","Prepare a signature image at your required dimensions."],
+white:["White Background Maker","Turn near-white background pixels pure white. Works best on plain backgrounds."],
+crop:["Photo Cropper","Crop an image using a selected aspect ratio."],
+join:["Photo + Signature Joiner","Combine a photo and signature into one image."],
+convert:["JPG / PNG Converter","Convert your image to another common format."],
+sheet:["Passport Photo Sheet","Arrange multiple copies of a photo on a printable page."]
+};
+const guides={"compress": ["Compress an image to an exact KB target", "Use this when an upload form limits the maximum image file size.", "1. Choose a JPG or PNG image.", "2. Enter the maximum target size in KB.", "3. Select JPG for the most reliable size reduction.", "4. Select Process image, review the resulting file size, then download it.", ["A target is a maximum goal, not a guarantee: very small limits can require visible quality loss.", "PNG is lossless and may remain above the requested size.", "If the result is still too large, reduce pixel dimensions with the Image Resizer first."]], "resize": ["Resize an image to exact pixel dimensions", "Use this when an application specifies width and height in pixels.", "1. Choose your image.", "2. Enter the required width and height in pixels.", "3. Keep Keep aspect ratio enabled to avoid stretching, or turn it off only if the form requires exact dimensions.", "4. Process the image and download the result.", ["Pixel dimensions are not the same as print dimensions in inches or centimetres.", "If the required ratio differs from your image, crop it first to avoid distortion."]], "passport": ["Create a passport-style photo crop", "Use this tool to crop a portrait to custom pixel dimensions.", "1. Select a clear, front-facing portrait.", "2. Enter the exact width and height stated by the passport authority.", "3. Choose center or top crop positioning.", "4. Process, inspect the crop and download.", ["This tool does not verify identity-photo compliance or automatically detect head position.", "Country requirements vary. Check the official passport authority for size, background, face scale and image rules."]], "visa": ["Prepare a visa-style photo crop", "Use custom dimensions to create a crop for a visa application.", "1. Select your portrait image.", "2. Read the destination country and visa category instructions.", "3. Enter the required pixel width and height.", "4. Choose the crop position, process and inspect the output.", ["Visa photo rules can differ by country, visa type and online portal.", "This is a crop tool, not an official compliance checker. Verify background, face size, recency and file-size limits with the relevant authority."]], "signature": ["Resize a scanned or photographed signature", "Use this tool when a form asks for a signature image with specific pixel dimensions.", "1. Upload a clear signature image.", "2. Enter the required width and height in pixels.", "3. Process the image and inspect legibility.", "4. Download the resized signature.", ["Use a clean, high-contrast source image for best results.", "If a portal specifies a file-size limit or accepted format, use the compressor or converter after resizing."]], "white": ["Make a near-white background pure white", "This tool cleans up pixels that are already close to white.", "1. Upload an image with a plain, light background.", "2. Adjust the whiteness threshold.", "3. Process the image and inspect edges around hair and clothing.", "4. Download the result if the background looks natural.", ["This is not AI background removal and does not remove complex or colored backgrounds.", "A high threshold changes more pale pixels; inspect the subject carefully to avoid losing detail."]], "crop": ["Crop an image to a common aspect ratio", "Use this tool to create square, portrait or landscape crops.", "1. Select your image.", "2. Choose 1:1, 3:4, 4:3, 2:3 or original ratio.", "3. Process and inspect the crop.", "4. Download the cropped image.", ["The current crop is centered automatically; it does not provide a draggable crop frame.", "For forms with exact pixel requirements, use Image Resizer after cropping."]], "join": ["Combine a photo and a signature in one image", "Use this when a form asks for a combined portrait-and-signature file.", "1. Select your main portrait.", "2. Choose the signature image in the controls.", "3. Set the output width and choose stacked or side-by-side layout.", "4. Process, inspect the combined file and download.", ["The tool places the two images together; it does not validate the portal-specific layout.", "Keep both source images readable and check the final dimensions and file size before uploading."]], "convert": ["Convert between JPG, PNG and WebP", "Use this to change an image into a format accepted by an online form.", "1. Select your image.", "2. Choose JPG, PNG or WebP as the output format.", "3. Process the image.", "4. Download the converted file.", ["JPG does not support transparency; transparent areas are filled with white.", "PNG supports transparency but can create larger files. Check the destination form accepted formats."]], "sheet": ["Arrange multiple passport-style photos for printing", "Use this to place repeated copies of one image on a single printable image.", "1. Choose the photo you want to repeat.", "2. Set the number of columns and rows.", "3. Enter each photo width in pixels and the gap between copies.", "4. Process and download the sheet for printing.", ["The tool repeats your original image; it does not automatically create a legally compliant passport crop.", "Print scaling and physical dimensions depend on your printer settings. Check the printed size with a ruler."]]};
+
+function loadFile(file,which=1){
+if(!file)return;
+if(!file.type.startsWith("image/")){alert("Please select a valid image file.");return}
+if(file.size>25*1024*1024){alert("Please choose an image smaller than 25 MB for reliable browser processing.");return}
+const url=URL.createObjectURL(file);const im=new Image();
+im.onload=()=>{
+ if(im.naturalWidth*im.naturalHeight>40000000){URL.revokeObjectURL(url);alert("This image is very large (over 40 megapixels). Please resize it before uploading.");return}
+ job++;lastBlob=null;if(resultUrl){URL.revokeObjectURL(resultUrl);resultUrl=null}
+ if(which===2){if(second?.url)URL.revokeObjectURL(second.url);second={img:im,name:file.name,fileSize:file.size,url,demo:false};renderPreview();if($("#download"))$("#download").disabled=true;setStatus("Signature selected. Process again.")}
+ else{if(source?.url)URL.revokeObjectURL(source.url);source={img:im,name:file.name,fileSize:file.size,url,demo:false};sourceName=file.name;lastBlob=null;$("#fileBadge").textContent=file.name;renderPreview();renderControls();const st=$("#status");if(st)st.textContent=`${im.naturalWidth} × ${im.naturalHeight} px · ${(file.size/1024).toFixed(1)} KB · Ready`}
+};
+im.onerror=()=>{URL.revokeObjectURL(url);alert("This image could not be opened. Try a JPG, PNG or WebP file.")};im.src=url
+}
+function demoSvg(kind="portrait"){
+ const svg=kind==="signature"?`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320"><rect width="900" height="320" rx="24" fill="#fff"/><path d="M70 210 C150 40 180 290 270 150 S390 260 470 130 S600 240 670 100 S760 200 830 95" fill="none" stroke="#172b22" stroke-width="12" stroke-linecap="round"/><text x="450" y="285" text-anchor="middle" font-family="Arial" font-size="22" fill="#748579">SAMPLE SIGNATURE</text></svg>`:`<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900"><rect width="720" height="900" fill="#eef4ef"/><rect x="95" y="65" width="530" height="770" rx="24" fill="#fff"/><circle cx="360" cy="330" r="142" fill="#d9a17c"/><path d="M218 322 Q210 150 360 165 Q520 150 505 330 Q460 245 360 245 Q270 245 218 322" fill="#303c37"/><path d="M150 770 Q170 520 360 500 Q550 520 570 770" fill="#4d8b70"/><text x="360" y="810" text-anchor="middle" font-family="Arial" font-size="24" fill="#718178">SAMPLE PHOTO</text></svg>`;
+ return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)
+}
+function ensureDemoSource(){
+ if(source)return;
+ const url=demoSvg("portrait"),im=new Image();
+ im.onload=()=>{source={img:im,name:"PhotoSpec sample image",fileSize:0,url:null,demo:true};sourceName=source.name;$("#fileBadge").textContent="Demo sample · upload yours";renderPreview();renderControls();const st=$("#status");if(st)st.textContent="Example image loaded · Upload your own photo to replace it."};
+ im.src=url
+}
+function ensureDemoSignature(){
+ if(second)return;
+ const im=new Image();im.onload=()=>{second={img:im,name:"PhotoSpec sample signature",fileSize:0,url:null,demo:true};};im.src=demoSvg("signature")
+}
+$("#heroUpload").onclick=()=>$("#fileInput").click();
+$("#fileInput").onchange=e=>{loadFile(e.target.files[0]);e.target.value=""};
+const dz=$("#dropzone");["dragenter","dragover"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.style.borderColor="#2b7656"}));["dragleave","drop"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.style.borderColor="#c9d7ce"}));dz.addEventListener("drop",e=>loadFile(e.dataTransfer.files[0]));
+const toolPurpose={
+compress:["Make the same image file smaller (for example, to fit a 100 KB upload limit). It does not change what is in the photo.","Upload the JPG or PNG image that the website/application asks you to submit."],
+resize:["Change the image width and height in pixels. Use this when a form tells you exact pixel dimensions.","Upload the photo or graphic you need to resize."],
+passport:["Crop a portrait into a chosen passport-style width and height. It does not check official passport rules.","Upload a clear, front-facing portrait. Confirm the required size and rules with the passport authority."],
+visa:["Crop a portrait to custom dimensions for a visa application. It does not certify visa-photo compliance.","Upload a clear portrait and check the destination country's official photo requirements first."],
+signature:["Change the pixel dimensions of a scanned or photographed signature.","Upload a clear image of your handwritten signature, preferably on a plain light background."],
+white:["Turn pixels that are already close to white into pure white. It is not AI background removal.","Upload a photo with a plain, nearly white background. Complex or coloured backgrounds will remain."],
+crop:["Cut your image into a square, portrait or landscape shape (aspect ratio).","Upload the image you want to crop. The crop is centered automatically."],
+join:["Place a portrait and a signature together in one image file.","Upload your portrait first, then choose your separate signature image in the controls."],
+convert:["Save your image in another format such as JPG, PNG or WebP. The picture itself stays the same.","Upload the image you want to convert."],
+sheet:["Arrange several copies of one photo on a single printable image sheet.","Upload the portrait you want repeated on the print sheet."]};
+function updateGuide(name){const purpose=toolPurpose[name];if(purpose){$('#toolPurpose').textContent=purpose[0];$('#toolInputHint').textContent=purpose[1]}const g=guides[name];if(!g)return;$('#guideTitle').textContent='How to use: '+g[0];$('#guideIntro').textContent=g[1];$('#guideSteps').innerHTML=g.slice(2,6).map(x=>'<li>'+x.replace(/^\d+\.\s*/,'')+'</li>').join('');$('#guideTips').innerHTML=g[6].map(x=>'<li>'+x+'</li>').join('')}
+function chooseTool(name){active=name;job++;lastBlob=null;if(resultUrl){URL.revokeObjectURL(resultUrl);resultUrl=null}updateGuide(name);document.querySelectorAll(".tool").forEach(b=>b.classList.toggle("active",b.dataset.tool===name));$("#toolTitle").textContent=specs[name][0];$("#toolDesc").textContent=specs[name][1];if(name==="join")ensureDemoSignature();renderControls();if(!source){$("#preview").innerHTML=`<div class="empty"><b>▧</b>Loading example image…</div>`;ensureDemoSource()}else renderPreview();$("#workspace").scrollIntoView({behavior:"smooth",block:"start"})}
+document.querySelectorAll(".tool").forEach(b=>b.onclick=()=>chooseTool(b.dataset.tool));
+function field(label,id,val,type="number",extra=""){return `<label for="${id}">${label}</label><input id="${id}" type="${type}" value="${val}" ${extra}>`}
+function renderControls(){let h=`<label>Selected image</label><button class="secondary" id="pickMain">Choose / replace image</button><p style="font-size:11px;color:#718078;margin:-7px 0 12px">The preview is a sample only. Tap here to upload the real image you want to edit.</p><input type="file" id="mainFile" accept="image/*" hidden>`;
+const pair=(a,b)=>`<div class="controlrow">${a}${b}</div>`;
+if(active==="compress")h+=field("Target size (KB)","kb",100)+`<label>Output format</label><select id="fmt"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option></select>`;
+if(active==="resize")h+=pair(field("Width (px)","w",600),field("Height (px)","h",600))+`<label><input type="checkbox" id="keep" checked style="width:auto;margin:0 6px 0 0"> Keep aspect ratio</label>`;
+if(active==="passport"||active==="visa")h+=pair(field("Width (px)","w",active==="passport"?600:600),field("Height (px)","h",active==="passport"?600:600))+`<label>Crop position</label><select id="position"><option value="center">Center</option><option value="top">Top</option></select><p style="font-size:10px;color:#718078">These are editable example dimensions, not official government specifications.</p>`;
+if(active==="signature")h+=pair(field("Width (px)","w",300),field("Height (px)","h",100));
+if(active==="white")h+=field("Whiteness threshold (0–255)","threshold",225)+`<p style="font-size:10px;color:#718078">This simple tool replaces near-white pixels only; it does not remove complex backgrounds.</p>`;
+if(active==="crop")h+=`<label>Aspect ratio</label><select id="ratio"><option value="1:1">1 : 1 Square</option><option value="3:4">3 : 4 Portrait</option><option value="4:3">4 : 3 Landscape</option><option value="2:3">2 : 3 Portrait</option><option value="free">Original ratio</option></select>`;
+if(active==="join")h+=`<label>Signature image</label><button class="secondary" id="pickSecond">Choose signature</button><input type="file" id="secondFile" accept="image/*" hidden>${field("Output width (px)","w",800)}<label>Layout</label><select id="layout"><option value="stack">Photo above signature</option><option value="side">Photo beside signature</option></select>`;
+if(active==="convert")h+=`<label>Output format</label><select id="fmt"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select>`;
+if(active==="sheet")h+=pair(field("Columns","cols",3),field("Rows","rows",2))+field("Photo width (px)","pw",300)+field("Gap (px)","gap",24);
+h+=`<div class="helper-note"><b>Before you process:</b> The sample preview is only to demonstrate the tool. Upload your own file above to create your personal result.</div><button class="primary action" id="process">Create my result</button><button class="secondary" id="download" ${lastBlob?"":"disabled"}>Download result</button><div class="status" id="status">Your image is ready to process.</div>`;
+$("#controls").innerHTML=h;
+$("#pickMain").onclick=()=>$("#mainFile").click();$("#mainFile").onchange=e=>{loadFile(e.target.files[0]);e.target.value=""};
+if($("#pickSecond")){$("#pickSecond").onclick=()=>$("#secondFile").click();$("#secondFile").onchange=e=>{loadFile(e.target.files[0],2);e.target.value=""}}
+$("#process").onclick=processImage;
+if(active==="resize"){const w=$("#w"),h=$("#h"),sync=from=>{if(!source||!$("#keep").checked)return;const r=source.img.width/source.img.height;if(from===w)h.value=Math.max(1,Math.round(w.value/r));else w.value=Math.max(1,Math.round(h.value*r))};w.oninput=()=>sync(w);h.oninput=()=>sync(h);$("#keep").onchange=()=>sync(w);sync(w)}$("#download").onclick=downloadResult;
+}
+function renderPreview(){if(!source){$("#preview").innerHTML='<div class="empty"><b>▧</b>Upload an image to see your preview</div>';return}const card=document.createElement('div');card.className='compare-card';card.style.maxWidth='620px';card.style.width='100%';const label=document.createElement('div');label.className='compare-label';label.textContent=source.demo?'DEMO ONLY — not your photo':'YOUR UPLOADED ORIGINAL';const im=document.createElement('img');im.src=source.img.src;im.alt='Selected image preview';im.style.cssText='width:100%;max-height:340px;object-fit:contain;background:#f6f8f6;border-radius:9px';card.append(label,im);$("#preview").replaceChildren(card)}
+function canvas(w,h){w=Math.max(1,Math.min(12000,Math.round(Number(w)||1)));h=Math.max(1,Math.min(12000,Math.round(Number(h)||1)));if(w*h>40000000)throw new Error("Output is too large. Reduce the width or height and try again.");const c=document.createElement("canvas");c.width=w;c.height=h;return c}
+function cropDraw(ctx,img,x,y,w,h,mode="center"){const r=Math.max(w/img.width,h/img.height),sw=w/r,sh=h/r,sx=(img.width-sw)/2,sy=mode==="top"?0:(img.height-sh)/2;ctx.drawImage(img,sx,sy,sw,sh,x,y,w,h)}
+function setStatus(s){const el=$("#status");if(el)el.textContent=s;const on=s==="Processing…",p=$("#preview"),btn=$("#process"),old=p.querySelector(".busy");if(old)old.remove();if(on){const d=document.createElement("div");d.className="busy";d.setAttribute("role","status");d.innerHTML="<i></i>Processing your image…";p.append(d);p.scrollIntoView({behavior:"smooth",block:"center"})}if(btn){btn.disabled=on;btn.textContent=on?"Processing…":"Process image"}}
+function output(c,mime="image/jpeg",quality=.9){return new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(new Error("Image export failed")),mime,quality))}
+function drawForJpeg(ctx,img,w,h){ctx.fillStyle="#fff";ctx.fillRect(0,0,w,h);ctx.drawImage(img,0,0,w,h)}
+async function processImage(){if(!source||source.demo){setStatus("This is only a sample. Please upload your own photo or signature first.");return}const my=++job;lastBlob=null;$("#download").disabled=true;setStatus("Processing…");try{
+await new Promise(r=>setTimeout(r,700));if(my!==job)return;
+const im=source.img;let c, mime="image/jpeg",q=.9;
+if(active==="compress"){
+mime=$("#fmt").value;const target=Math.max(5,Math.min(10240,Number($("#kb").value)||100))*1024;
+let scale=1,best=null,bestCanvas=null;
+for(let pass=0;pass<16;pass++){
+ c=canvas(im.width*scale,im.height*scale);const g=c.getContext("2d",{alpha:mime!=="image/jpeg"});
+ if(mime==="image/jpeg")drawForJpeg(g,im,c.width,c.height);else g.drawImage(im,0,0,c.width,c.height);
+ if(mime==="image/png"){
+  const candidate=await output(c,mime);if(!best||candidate.size<best.size){best=candidate;bestCanvas=c}
+  if(candidate.size<=target)break;
+  const factor=Math.max(.35,Math.min(.88,Math.sqrt(target/candidate.size)*.92));scale*=factor;
+ }else{
+  let lo=.32,hi=.94,passBest=null;
+  for(let i=0;i<9;i++){const q=(lo+hi)/2,t=await output(c,mime,q);if(t.size<=target){passBest=t;lo=q}else hi=q}
+  const low=await output(c,mime,.32);if(!passBest&&(!best||low.size<best.size)){best=low;bestCanvas=c}else if(passBest){best=passBest;bestCanvas=c;break}
+  if(low.size<=target){best=low;bestCanvas=c;break}
+  scale*=Math.max(.35,Math.min(.88,Math.sqrt(target/low.size)*.9));
+ }
+ if(scale<.08)break;
+}
+if(!best)throw new Error("Could not compress this image.");if(my!==job)return;lastBlob=best;c=bestCanvas;lastDimensions={width:c.width,height:c.height};showResult(best);setStatus(`Result: ${(best.size/1024).toFixed(1)} KB · ${c.width} × ${c.height} px${best.size>target?" · Target not reached; try a larger limit":" · Within target"}`);return
+}
+if(active==="resize"||active==="signature"){let w=Math.min(12000,Math.max(1,Number($("#w").value)||300)),h=Math.min(12000,Math.max(1,Number($("#h").value)||100));if(active==="resize"&&$("#keep").checked){const ratio=im.width/im.height;if(w/h>ratio)w=Math.round(h*ratio);else h=Math.round(w/ratio)}c=canvas(w,h);c.getContext("2d").drawImage(im,0,0,w,h)}
+if(active==="passport"||active==="visa"){let w=Math.min(12000,Math.max(1,Number($("#w").value)||600)),h=Math.min(12000,Math.max(1,Number($("#h").value)||600));c=canvas(w,h);cropDraw(c.getContext("2d"),im,0,0,w,h,$("#position").value)}
+if(active==="white"){c=canvas(im.width,im.height);const ctx=c.getContext("2d");ctx.drawImage(im,0,0);const d=ctx.getImageData(0,0,c.width,c.height),t=Math.min(255,Math.max(0,Number($("#threshold").value)||225));for(let i=0;i<d.data.length;i+=4)if(d.data[i]>t&&d.data[i+1]>t&&d.data[i+2]>t){d.data[i]=d.data[i+1]=d.data[i+2]=255}ctx.putImageData(d,0,0)}
+if(active==="crop"){let ratio=$("#ratio").value;if(ratio==="free"){c=canvas(im.width,im.height);c.getContext("2d").drawImage(im,0,0)}else{let [rw,rh]=ratio.split(":").map(Number),w=im.width,h=Math.round(w*rh/rw);if(h>im.height){h=im.height;w=Math.round(h*rw/rh)}c=canvas(w,h);cropDraw(c.getContext("2d"),im,0,0,w,h)}}
+if(active==="join"){if(!second){setStatus("Please choose a signature image too.");return}let w=Math.max(100,Number($("#w").value)||800),layout=$("#layout").value,photoH=Math.round(w*im.height/im.width),sigW=layout==="stack"?w:Math.round(w*.45),sigH=Math.round(sigW*second.img.height/second.img.width),gap=25;c=canvas(layout==="stack"?w:w+gap+sigW,layout==="stack"?photoH+gap+sigH:Math.max(photoH,sigH));let ctx=c.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(im,0,0,w,photoH);if(layout==="stack")ctx.drawImage(second.img,0,photoH+gap,sigW,sigH);else ctx.drawImage(second.img,w+gap,0,sigW,sigH)}
+if(active==="convert"){mime=$("#fmt").value;c=canvas(im.width,im.height);if(mime==="image/jpeg")drawForJpeg(c.getContext("2d"),im,c.width,c.height);else c.getContext("2d").drawImage(im,0,0)}
+if(active==="sheet"){let cols=Math.max(1,Math.min(10,Number($("#cols").value)||3)),rows=Math.max(1,Math.min(10,Number($("#rows").value)||2)),pw=Math.max(30,Number($("#pw").value)||300),gap=Math.max(0,Number($("#gap").value)||24),ph=Math.round(pw*im.height/im.width);c=canvas(cols*pw+(cols+1)*gap,rows*ph+(rows+1)*gap);let ctx=c.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,c.width,c.height);for(let y=0;y<rows;y++)for(let x=0;x<cols;x++)ctx.drawImage(im,gap+x*(pw+gap),gap+y*(ph+gap),pw,ph)}
+if(!c){setStatus("Could not process this image.");return}const out=await output(c,mime,.92);if(my!==job)return;lastBlob=out;lastDimensions={width:c.width,height:c.height};showResult(lastBlob);setStatus(`Done · ${(lastBlob.size/1024).toFixed(1)} KB · ${c.width} × ${c.height} px`);
+}catch(e){setStatus("Could not process this image. Try another image.")}}
+function showResult(blob){
+if(resultUrl)URL.revokeObjectURL(resultUrl);
+const url=URL.createObjectURL(blob);resultUrl=url;
+const original=source?.img?.src||"";
+const sourceSize=source?.fileSize||0;
+const sourceKB=sourceSize?sourceSize/1024:null;
+const outputKB=blob.size/1024;
+const dims=lastDimensions?`${lastDimensions.width} × ${lastDimensions.height} px`:"Processed image";
+const preview=document.createElement("div");preview.className="compare-grid";
+const before=document.createElement("div");before.className="compare-card";
+before.innerHTML='<div class="compare-label"><span>'+(source?.demo?'Example image':'Original image')+'</span></div>'; 
+if(original){const a=document.createElement("img");a.src=original;a.alt="Original image preview";before.append(a)}
+const after=document.createElement("div");after.className="compare-card result-card";
+after.innerHTML='<div class="compare-label"><span>Your result</span><em>READY</em></div>';
+const b=document.createElement("img");b.src=url;b.alt="Processed result preview";after.append(b);
+preview.append(after,before);
+const stats=document.createElement("div");stats.className="result-stats";
+const values=[['OUTPUT SIZE',`${outputKB.toFixed(1)} KB`],['DIMENSIONS',dims],['FORMAT',(blob.type.split('/')[1]||'image').toUpperCase()]];
+values.forEach(([label,value])=>{const item=document.createElement('div');item.className='result-stat';const strong=document.createElement('b');strong.textContent=value;const small=document.createElement('small');small.textContent=label;item.append(strong,small);stats.append(item)});
+const ready=document.createElement('div');ready.className='result-ready';ready.textContent=source?.demo?'✓ Demo result ready · Upload your own image to create your personal result':(sourceKB?`✓ Result ready · Original ${sourceKB.toFixed(1)} KB → New ${outputKB.toFixed(1)} KB`:'✓ Your processed image is ready to download');
+const area=document.createElement('div');area.style.cssText='width:100%;display:flex;flex-direction:column;gap:10px';area.append(ready,preview,stats);
+const more=document.createElement("div");more.className="more";more.innerHTML="<b>Continue editing with another tool</b><div></div>";
+const box=more.querySelector("div");Object.keys(specs).filter(k=>k!==active).forEach(k=>{const x=document.createElement("button");x.textContent=specs[k][0];x.onclick=()=>chooseTool(k);box.append(x)});
+area.append(more);$("#preview").replaceChildren(area);
+$("#download").disabled=false;
+const btn=$("#process");if(btn){btn.disabled=false;btn.textContent="Process image"}
+$("#preview").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function downloadResult(){if(!lastBlob)return;const ext=lastBlob.type==="image/png"?"png":lastBlob.type==="image/webp"?"webp":"jpg";const a=document.createElement("a");a.href=URL.createObjectURL(lastBlob);a.download="photospec-"+active+"."+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+renderControls();
+const requestedTool=new URLSearchParams(location.search).get('tool');if(requestedTool&&specs[requestedTool]){chooseTool(requestedTool)}else{updateGuide(active)}
+$("#year").textContent=new Date().getFullYear();
+let installPrompt=null;const installBtn=$("#installApp");
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installPrompt=e;installBtn.hidden=false});
+installBtn.addEventListener("click",async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;installBtn.hidden=true});
+if("serviceWorker" in navigator && location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}
+</script>
+</body></html>
